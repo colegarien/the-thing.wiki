@@ -1,3 +1,3 @@
 Welcome to the the-thing wiki!
 
-![Diagram](http://jgraph.github.io/drawio-github/diagram.png)
+![Diagram](https://raw.githubusercontent.com/colegarien/the-thing/master/Diagrams/simple-model.svg)
